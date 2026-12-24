@@ -1,0 +1,1763 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saciid Deck | about my self</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Saciid<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Saciid Deck</span></h1>
+            <h2><h2>
+    I'm a <span id="typing"></span>
+</h2><h2>
+    <style>
+        <script>
+        const typingText = [
+    "Web Developer",
+    "Computer Science Student",
+    "Creative Thinker"
+];
+
+let textIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    const element = document.getElementById("typing");
+    const currentText = typingText[textIndex];
+
+    if (!deleting) {
+        element.textContent = currentText.substring(0, charIndex + 1);
+        charIndex++;
+
+        if (charIndex === currentText.length) {
+            deleting = true;
+            setTimeout(typeEffect, 1500);
+            return;
+        }
+    } else {
+        element.textContent = currentText.substring(0, charIndex - 1);
+        charIndex--;
+
+        if (charIndex === 0) {
+            deleting = false;
+            textIndex = (textIndex + 1) % typingText.length;
+        }
+    }
+
+    setTimeout(typeEffect, deleting ? 60 : 100);
+}
+
+typeEffect();
+</script>
+   #typing {
+    color: #00bfff;
+    border-right: 3px solid #00bfff;
+    padding-right: 5px;
+}
+</style>
+            <p>
+                I build modern websites and creative digital
+                experiences. Welcome to my personal portfolio.
+            </p>
+            <a href="#about" class="btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-image">
+                <div class="image-box">
+                    <span>SD</span>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <p class="section-title">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+                <h3>I'm Saciid Deck</h3>
+
+                <p>
+                    I am a Computer Science and IT student
+                    with a strong passion for technology,
+                    web development, and digital innovation.
+                </p>
+
+                <p>
+                    I have experience in accounting and
+                    computer-related work. I enjoy learning
+                    new skills and building creative projects.
+                    also iam a teacher and i have a lot of experience in teaching
+                     and i have a lot of knowledge in computer science and information technology.
+                     am a teacher for four years  am saying to you thanks welcome to my profile.
+                </p>
+
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+        <div class="section-heading">
+            <p class="section-title">WHAT I CAN DO</p>
+            <h2>My <span>Skills</span></h2>
+            <p>Here are some of my technical and professional skills.</p>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>computer applications</h3>
+                <p>with basic & Ms office.</p>
+                <div class="progress">
+                    <div class="progress-bar html"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Graphics Design</h3>
+                <p>Designing modern graphics and visuals.</p>
+                <div class="progress">
+                    <div class="progress-bar css"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>typing skills</h3>
+                <p>with good speed and accuracy.</p>
+                <div class="progress">
+                    <div class="progress-bar js"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>HTML & CSS</h3>
+                <p>Building website structures and styling.</p>
+                <div class="progress">
+                    <div class="progress-bar computer"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Accounting</h3>
+                <p>Financial records and calculations.</p>
+                <div class="progress">
+                    <div class="progress-bar accounting"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+<style>
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+
+/* NAVIGATION */
+header {
+    width: 100%;
+    background: #0b1d35;
+    padding: 20px 8%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span,
+.hero h1 span,
+.about-text h2 span,
+.section-heading h2 span {
+    color: #00bfff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00bfff;
+}
+
+/* HOME */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 8% 60px;
+    background: linear-gradient(120deg, #071426, #102c50);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.welcome,
+.section-title {
+    color: #00bfff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #b7c9df;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    color: #c5d2e0;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #00bfff;
+    color: #071426;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* ABOUT */
+.about {
+    padding: 100px 8%;
+    background: #0b1d35;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    width: 300px;
+    height: 350px;
+    background: linear-gradient(135deg, #00bfff, #102c50);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-box span {
+    font-size: 90px;
+    font-weight: bold;
+}
+
+.about-text {
+    max-width: 550px;
+}
+
+.about-text h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.about-text h3 {
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #c5d2e0;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* SKILLS */
+.skills {
+    padding: 100px 8%;
+    background: #071426;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: #b7c9df;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background: #0b1d35;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #193c61;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #00bfff;
+}
+
+.skill-card h3 {
+    color: #00bfff;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #c5d2e0;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.progress {
+    height: 8px;
+    background: #193c61;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #00bfff;
+    border-radius: 10px;
+}
+
+.html {
+    width: 70%;
+}
+
+.css {
+    width: 60%;
+}
+
+.js {
+    width: 30%;
+}
+
+.computer {
+    width: 75%;
+}
+
+.accounting {
+    width: 80%;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .about {
+        padding: 70px 5%;
+    }
+
+    .skills {
+        padding: 70px 5%;
+    }
+}
+
+</style>
+
+<div class="project-card">
+    <div class="project-icon">01</div>
+    <h3>My First Website</h3>
+    <p>
+        A simple and modern website built
+        using HTML, CSS and JavaScript.
+    </p>
+    <span>HTML | CSS | JavaScript</span>
+</div>
+<style>
+    
+/* MY FIRST WEBSITE PROJECT */
+
+.project-card {
+    background: #0b1d35;
+    border: 1px solid #193c61;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #00bfff;
+    box-shadow: 0 10px 25px rgba(0, 191, 255, 0.15);
+}
+
+.project-icon {
+    width: 55px;
+    height: 55px;
+    background: #00bfff;
+    color: #071426;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #c5d2e0;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project-card span {
+    color: #00bfff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+</style>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+
+    <div class="section-heading">
+        <p class="section-title">GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+        <p>Feel free to contact me for any project or opportunity.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>Email Address</h3>
+            <p>saciidlozaano45@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Phone Number</h3>
+            <p>+252614204330</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Location</h3>
+            <p>Mogadishu, Somalia</p>
+        </div>
+
+    </div>
+
+</section>
+<style>
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 100px 8%;
+    background: #071426;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.contact-card {
+    background: #0b1d35;
+    border: 1px solid #193c61;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #00bfff;
+    transform: translateY(-5px);
+}
+
+.contact-card h3 {
+    color: #00bfff;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #c5d2e0;
+    overflow-wrap: anywhere;
+}
+
+</style>
+
+<!-- FOOTER SECTION -->
+<footer class="footer">
+
+    <h2>Saciid<span>.</span></h2>
+
+    <p>Building My Future Through Technology.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Saciid Deck. All Rights Reserved.
+    </p>
+
+</footer>
+<style>
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 150px 5% 60px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 250px;
+        height: 280px;
+    }
+
+    .about-text h2 {
+        font-size: 32px;
+    }
+
+    .skills,
+    .projects,
+    .contact {
+        padding: 70px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .skills-container,
+    .projects-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+/* SMALL PHONES */
+
+@media screen and (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+</style>
+<style>
+
+/* FOOTER SECTION */
+
+.footer {
+    background: #0b1d35;
+    padding: 50px 8% 25px;
+    text-align: center;
+    border-top: 1px solid #193c61;
+}
+
+.footer h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer h2 span {
+    color: #00bfff;
+}
+
+.footer p {
+    color: #b7c9df;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #00bfff;
+}
+
+.footer .copyright {
+    border-top: 1px solid #193c61;
+    padding-top: 20px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+</style>
+<button id="backToTop" title="Back to Top">
+    ↑
+</button>
+<style>
+    /* Back To Top Button */
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #00bfff;
+    color: #071426;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+</style>
+<button id="themeToggle" class="theme-btn">
+    ☀️ Light Mode
+</button>
+<style>
+    /* Theme Button */
+
+.theme-btn {
+    background: #00bfff;
+    color: #071426;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Light Mode */
+
+body.light-mode {
+    background: #f4f7fb;
+    color: #071426;
+}
+
+body.light-mode header,
+body.light-mode .about,
+body.light-mode .projects {
+    background: #ffffff;
+}
+
+body.light-mode .skills,
+body.light-mode .contact {
+    background: #f4f7fb;
+}
+
+body.light-mode .project-card,
+body.light-mode .skill-card,
+body.light-mode .contact-card {
+    background: #ffffff;
+    border-color: #d5e0eb;
+}
+
+body.light-mode .project-card h3,
+body.light-mode .project-card p {
+    color: #071426;
+}
+</style>
+<div class="visitor-counter">
+    <h3>Website Visitors</h3>
+    <p>Visitors: <span id="visitorCount">0</span></p>
+</div>
+<style>
+    /* Visitor Counter */
+
+.visitor-counter {
+    background: #0b1d35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 30px auto;
+    width: 250px;
+    border: 1px solid #00bfff;
+    border-radius: 15px;
+}
+
+.visitor-counter h3 {
+    color: #00bfff;
+    margin-bottom: 10px;
+}
+
+.visitor-counter p {
+    font-size: 18px;
+}
+</style>
+<div class="digital-clock">
+    <h3>Current Time</h3>
+    <div id="clock">00:00:00</div>
+    <p id="todayDate"></p>
+</div>
+<style>
+    /* Digital Clock */
+
+.digital-clock {
+    background: #0b1d35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    width: 280px;
+    margin: 30px auto;
+    border: 1px solid #00bfff;
+    border-radius: 15px;
+}
+
+.digital-clock h3 {
+    color: #00bfff;
+    margin-bottom: 15px;
+}
+
+#clock {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+#todayDate {
+    margin-top: 12px;
+    color: #c5d2e0;
+}
+</style>
+<div id="clock"></div>
+<div id="todayDate"></div>
+
+<script>
+    const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        themeToggle.textContent = "🌙 Dark Mode";
+    } else {
+        themeToggle.textContent = "☀️ Light Mode";
+    }
+});
+</script>
+<script>
+function updateClock() {
+    const now = new Date();
+
+    document.getElementById("clock").textContent =
+        now.toLocaleTimeString("en-GB", {
+            timeZone: "Africa/Mogadishu"
+        });
+
+    document.getElementById("todayDate").textContent =
+        now.toLocaleDateString("en-GB", {
+            timeZone: "Africa/Mogadishu",
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+        });
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+</script>
+<a
+    href="https://wa.me/252614204830"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener"
+>
+    WhatsApp Me
+</a>
+<style>
+    /* WhatsApp Button */
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: #25D366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+    transform: translateY(-5px);
+}
+</style>
+<a href="Saciid_Deck_Maxamed_CV.pdf"
+   class="cv-button"
+   download>
+    Download My CV
+</a>
+<style>
+    /* CV Download Button */
+
+.cv-button {
+    display: inline-block;
+    background: #00bfff;
+    color: #071426;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.cv-button:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+</style>
+<!-- My Gallery -->
+
+<section class="gallery" id="gallery">
+
+    <div class="section-heading">
+        <h2>My Gallery</h2>
+        <p>Explore My Work</p>
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="tayo.jpg" alt="Website Project">
+            <h3>waqtigii ardey ga aan ahaa</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="photo.jpg" alt="Computer Work">
+            <h3>waqtiqii aan ciyaalka xaafada ahaa</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="sawir.jfif" alt="Creative Project">
+            <h3>hada markaan Engineer noqdey</h3>
+        </div>
+
+    </div>
+
+</section>
+<!-- Image Lightbox -->
+
+<div id="lightbox" class="lightbox">
+    <span id="closeLightbox">&times;</span>
+    <img id="lightboxImage" src="" alt="Enlarged Image">
+</div>
+<style>
+    /* Image Lightbox */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 85%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#closeLightbox {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+</style>
+<script
+const galleryImages = document.querySelectorAll(".gallery-item img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const closeLightbox = document.getElementById("closeLightbox");
+
+galleryImages.forEach(image => {
+    image.style.cursor = "pointer";
+
+    image.addEventListener("click", function () {
+        lightboxImage.src = this.src;
+        lightbox.style.display = "flex";
+    });
+});
+
+closeLightbox.addEventListener("click", function () {
+    lightbox.style.display = "none";
+});
+
+lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) {
+        lightbox.style.display = "none";
+    }
+});
+</script>
+<style>
+    
+</style>
+<style>/* My Gallery */
+
+.gallery {
+    padding: 100px 8%;
+    background: #071426;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    background: #0b1d35;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    padding: 20px;
+    color: #00bfff;
+}</style>
+<!-- Testimonials Section -->
+
+<section class="testimonials" id="testimonials">
+
+    <div class="section-heading">
+        <h2>What People Say</h2>
+        <p>Feedback About My Work</p>
+    </div>
+
+    <div class="testimonials-container">
+
+        <div class="testimonial-card">
+            <div class="quote">“</div>
+            <p>
+                Saciid is passionate about technology
+                and always works hard to improve.
+            </p>
+            <h3>01</h3>
+            <span></span>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="quote">“</div>
+            <p>
+                A creative beginner with a strong
+                interest in web development.
+            </p>
+            <h3>02</h3>
+            <span></span>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="quote">“</div>
+            <p>
+                Dedicated to learning and creating
+                modern digital experiences.
+            </p>
+            <h3>03</h3>
+            
+        </div>
+
+    </div>
+
+</section>
+<style>
+    /* Testimonials Section */
+
+.testimonials {
+    padding: 100px 8%;
+    background: #071426;
+}
+
+.testimonials-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    background: #0b1d35;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #193c61;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    border-color: #00bfff;
+}
+
+.quote {
+    font-size: 55px;
+    color: #00bfff;
+}
+
+.testimonial-card p {
+    color: #c5d2e0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.testimonial-card h3 {
+    color: white;
+}
+
+.testimonial-card span {
+    color: #00bfff;
+    font-size: 13px;
+}
+</style>
+<!-- FAQ Section -->
+
+<section class="faq" id="faq">
+
+    <div class="section-heading">
+        <h2>if you want to contact me first ask this question</h2>
+        <p>Questions About My Work</p>
+    </div>
+
+    <div class="faq-container">
+
+        <details class="faq-item">
+            <summary>Who is Saciid Deck?</summary>
+            <p>
+                I am a Computer Science student
+                interested in web development.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>What services do you offer?</summary>
+            <p>
+                I am learning website development,
+                HTML, CSS and JavaScript.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How can I contact you?</summary>
+            <p>
+                You can contact me through email
+                or WhatsApp.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>what do you want?</summary>
+            <p>
+                Contact me to discuss your website project.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+<style>
+    /* FAQ Section */
+
+.faq {
+    padding: 100px 8%;
+    background: #0b1d35;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.faq-item {
+    background: #071426;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #193c61;
+}
+
+.faq-item summary {
+    color: #00bfff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-item p {
+    color: #c5d2e0;
+    line-height: 1.7;
+    margin-top: 18px;
+}
+</style>
+<style>
+    /* Active Navigation */
+
+.nav-links a {
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #00bfff;
+}
+
+.nav-links a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 2px;
+    background: #00bfff;
+    border-radius: 5px;
+}
+</style>
+<script
+const navLinks = document.querySelectorAll(".nav-links a");
+const sections = document.querySelectorAll("section[id]");
+
+window.addEventListener("scroll", function () {
+    let current = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+        const sectionHeight = section.offsetHeight;
+
+        if (
+            window.scrollY >= sectionTop &&
+            window.scrollY < sectionTop + sectionHeight
+        ) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+});
+</script>
+<button class="menu-toggle" id="menuToggle">
+    ☰
+</button>
+
+<style>
+    /* Mobile Menu */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: #00bfff;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #0b1d35;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+</style>
+<script
+const menuToggle = document.getElementById("menuToggle");
+const navLinksMenu = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+    navLinksMenu.classList.toggle("show");
+
+    if (navLinksMenu.classList.contains("show")) {
+        menuToggle.textContent = "✕";
+    } else {
+        menuToggle.textContent = "☰";
+    }
+});
+
+navLinksMenu.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", function () {
+        navLinksMenu.classList.remove("show");
+        menuToggle.textContent = "☰";
+    });
+});
+</script>
+<!-- Website Preloader -->
+
+<div id="preloader">
+    <div class="loader"></div>
+    <h2>Saciid<span>.</span></h2>
+    <p>Loading Portfolio...</p>
+</div>
+<style>
+    /* Website Preloader */
+
+#preloader {
+    position: fixed;
+    inset: 0;
+    background: #071426;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.4s ease;
+}
+
+.loader {
+    width: 55px;
+    height: 55px;
+    border: 5px solid #193c61;
+    border-top: 5px solid #00bfff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-bottom: 20px;
+}
+
+#preloader h2 {
+    color: white;
+}
+
+#preloader h2 span {
+    color: #00bfff;
+}
+
+#preloader p {
+    color: #c5d2e0;
+    margin-top: 10px;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+#preloader.hide {
+    opacity: 0;
+    pointer-events: none;
+}
+</style>
+<script>
+    window.addEventListener("load", function () {
+    const preloader = document.getElementById("preloader");
+
+    setTimeout(function () {
+        preloader.classList.add("hide");
+
+        setTimeout(function () {
+            preloader.style.display = "none";
+        }, 400);
+
+    }, 1000);
+});
+</script>
+<div id="progress-bar"></div>
+<style>
+    /* Scroll Progress Bar */
+
+#progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 5px;
+    background: #00bfff;
+    z-index: 10000;
+    transition: width 0.1s;
+}
+</style>
+<script>
+    window.addEventListener("scroll", function () {
+    const scrollTop = document.documentElement.scrollTop;
+
+    const scrollHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+    const progress = (scrollTop / scrollHeight) * 100;
+
+    document.getElementById("progress-bar").style.width =
+        progress + "%";
+});
+</script>
+<div class="social-links">
+
+    <a href="https://facebook.com/" target="_blank">Facebook</a>
+
+    <a href="https://instagram.com/" target="_blank">Instagram</a>
+
+    <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+
+    <a href="https://github.com/" target="_blank">GitHub</a>
+
+</div>
+<style>
+    /* Social Media Links */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    color: #00bfff;
+    text-decoration: none;
+    border: 1px solid #00bfff;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #00bfff;
+    color: #071426;
+    transform: translateY(-5px);
+}
+</style>
+<style>
+    /* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+<script>
+    const revealElements = document.querySelectorAll(
+    ".about-content, .skill-card, .project-card, .contact-card, .gallery-item"
+);
+
+const revealObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+revealElements.forEach(function(element) {
+    element.classList.add("reveal");
+    revealObserver.observe(element);
+});
+</script>
+<meta name="theme-color" content="#071426">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<div class="custom-cursor"></div>
+<style>
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+</style>
+<script>
+
+const revealElements = document.querySelectorAll(
+    ".about-content, .skill-card, .project-card, .contact-card"
+);
+
+const revealObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+revealElements.forEach(function(element) {
+    element.classList.add("reveal");
+    revealObserver.observe(element);
+});
+
+</script>
+
+<section class="stats" id="stats">
+    <div class="stat-card">
+        <h2 class="counter" data-target="265">+</h2>
+        <p>Projects</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 class="counter" data-target="178">0</h2>
+        <p>Main Focus Areas</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 class="counter" data-target="100">0</h2>
+        <p>Dedication %</p>
+    </div>
+</section>
+<style>
+
+.stats {
+    padding: 70px 8%;
+    background: #071426;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.stat-card {
+    background: #0b1d35;
+    padding: 35px 20px;
+    border-radius: 15px;
+    border: 1px solid #193c61;
+}
+
+.stat-card h2 {
+    color: #00bfff;
+    font-size: 45px;
+}
+
+.stat-card p {
+    color: #c5d2e0;
+    margin-top: 10px;
+}
+
+@media(max-width: 600px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+<script>
+
+const counters = document.querySelectorAll(".counter");
+
+const statsObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            const counter = entry.target;
+            const target = Number(counter.dataset.target);
+            let count = 0;
+
+            const increment = Math.ceil(target / 50);
+
+            const timer = setInterval(function() {
+                count += increment;
+
+                if (count >= target) {
+                    count = target;
+                    clearInterval(timer);
+                }
+
+                counter.textContent = count;
+            }, 30);
+
+            statsObserver.unobserve(counter);
+        }
+    });
+});
+
+counters.forEach(counter => statsObserver.observe(counter));
+
+</script>
+<a href="#contact" class="quick-contact">
+    Let's Talk
+</a>
+<style>
+    .quick-contact {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    background: #00bfff;
+    color: #071426;
+    padding: 13px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 999;
+    box-shadow: 0 5px 20px #0005;
+    transition: 0.3s;
+}
+
+.quick-contact:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+</style>
+
+<button class="copy-email" id="copyEmail">
+    Copy Email
+</button>
+<style>
+
+.copy-email {
+    background: #00bfff;
+    color: #071426;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.copy-email:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+</style>
+<script>
+
+const copyEmail = document.getElementById("copyEmail");
+
+copyEmail.addEventListener("click", async function() {
+    try {
+        await navigator.clipboard.writeText("saciidlozaano45@gmail.com");
+        copyEmail.textContent = "Copied!";
+    } catch (error) {
+        copyEmail.textContent = "Copy failed";
+    }
+});
+
+</script>
+</html> 
